@@ -1,0 +1,6 @@
+requete,vecteur,metrique,rang,distance,categorie,fichier,chemin
+/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/classic-5.jpg,C,manhattan,1,3.006587,classic,classic-4.jpg,/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/classic-4.jpg
+/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/classic-5.jpg,C,manhattan,2,3.431287,classic,classic-13.jpg,/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/classic-13.jpg
+/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/classic-5.jpg,C,manhattan,3,3.901099,classic,classic-15.jpg,/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/classic-15.jpg
+/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/classic-5.jpg,C,manhattan,4,4.067539,classic,classic-1.jpg,/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/classic-1.jpg
+/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/classic-5.jpg,C,manhattan,5,5.360398,classic,classic-14.jpg,/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/classic-14.jpg

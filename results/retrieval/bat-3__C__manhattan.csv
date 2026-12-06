@@ -1,0 +1,6 @@
+requete,vecteur,metrique,rang,distance,categorie,fichier,chemin
+/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/bat-3.jpg,C,manhattan,1,4.063989,bat,bat-6.jpg,/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/bat-6.jpg
+/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/bat-3.jpg,C,manhattan,2,4.148628,bat,bat-2.jpg,/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/bat-2.jpg
+/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/bat-3.jpg,C,manhattan,3,4.409472,bat,bat-7.jpg,/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/bat-7.jpg
+/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/bat-3.jpg,C,manhattan,4,8.343330,bat,bat-1.jpg,/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/bat-1.jpg
+/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/bat-3.jpg,C,manhattan,5,8.382496,bat,bat-20.jpg,/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/bat-20.jpg

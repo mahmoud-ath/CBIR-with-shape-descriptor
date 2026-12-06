@@ -1,0 +1,41 @@
+RAPPORT D'EXTRACTION DES CARACTÉRISTIQUES
+============================================================
+Images traitées        : 180
+Vecteur A (forme)      : 15 dimensions
+Vecteur B (squelette)  : 8 dimensions
+Vecteur C (fusion)     : 23 dimensions
+
+Statuts d'alignement ACP :
+   isotropic  : 1
+   ok         : 179
+
+Valeurs non finies : AUCUNE
+
+Statistiques des descripteurs bruts (A) :
+   descripteur                 min        moy        max   ecart-type
+   area_norm                0.8900     2.3723     4.2953       0.8918
+   perimeter_norm           4.1652    10.7267    24.9116       4.2596
+   circularity              0.0870     0.3166     0.6628       0.1483
+   convexity                0.4155     0.7549     0.9715       0.1274
+   solidity                 0.4665     0.7497     0.9667       0.1208
+   eccentricity             0.1595     0.7995     0.9649       0.1901
+   aspect_log              -0.0996     0.5758     1.1350       0.3494
+   rectangularity           0.2585     0.5354     0.7442       0.1220
+   hu1                     -0.7958    -0.5827    -0.2466       0.1308
+   hu2                     -5.3605    -1.8592    -0.7930       0.9299
+   hu3                     -4.9155    -2.7909    -0.7410       0.7655
+   hu4                     -7.0217    -3.6070    -1.4825       0.9580
+   hu5                    -12.9999    -4.3946    11.0045       5.6992
+   hu6                     -8.3009    -1.2991     9.3964       4.7764
+   hu7                    -13.6713    -1.2487    12.0866       7.7070
+
+Statistiques des descripteurs bruts (B) :
+   descripteur                 min        moy        max   ecart-type
+   skel_len_over_diam       0.7649     4.1586    10.3987       2.1417
+   n_endpoints              2.0000     6.5333    14.0000       2.8971
+   n_junctions              0.0000     4.3778    15.0000       2.9461
+   n_branches               1.0000     6.6889    21.0000       4.0992
+   mean_branch_over_diam     0.2334     0.7832     3.5262       0.5960
+   max_branch_over_diam     0.4563     1.3495     3.6918       0.6496
+   skel_density             0.0041     0.0186     0.0396       0.0094
+   branch_len_cv            0.0000     0.5439     1.1529       0.2870

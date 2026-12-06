@@ -1,0 +1,6 @@
+requete,vecteur,metrique,rang,distance,categorie,fichier,chemin
+/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/camel-7.jpg,C,manhattan,1,7.821100,camel,camel-2.jpg,/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/camel-2.jpg
+/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/camel-7.jpg,C,manhattan,2,8.519522,camel,camel-12.jpg,/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/camel-12.jpg
+/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/camel-7.jpg,C,manhattan,3,8.870467,camel,camel-11.jpg,/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/camel-11.jpg
+/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/camel-7.jpg,C,manhattan,4,9.010942,camel,camel-10.jpg,/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/camel-10.jpg
+/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/camel-7.jpg,C,manhattan,5,9.928884,camel,camel-14.jpg,/home/mgkali/Desktop/multimedia-indexing/devoir-indiv/Formes/camel-14.jpg
