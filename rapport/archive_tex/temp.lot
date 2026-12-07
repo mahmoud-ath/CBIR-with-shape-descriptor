@@ -1,0 +1,27 @@
+\babel@toc {french}{}\relax 
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {3.1}{\ignorespaces Répartition des images par catégorie déduite du nom de fichier.}}{6}{table.caption.5}%
+\contentsline {table}{\numberline {3.2}{\ignorespaces Proximité intra-classe mesurée par IoU (rotations et miroirs inclus).}}{9}{table.caption.8}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {4.1}{\ignorespaces Pipeline de prétraitement et justification de chaque étape.}}{10}{table.4.1}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {5.1}{\ignorespaces Définitions des huit descripteurs scalaires du vecteur A.}}{13}{table.caption.10}%
+\contentsline {table}{\numberline {5.2}{\ignorespaces Lecture critique des descripteurs de forme.}}{14}{table.caption.11}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {6.1}{\ignorespaces Les huit descripteurs du vecteur B. Toutes les longueurs sont normalisées par le diamètre $D$.}}{16}{table.caption.12}%
+\contentsline {table}{\numberline {6.2}{\ignorespaces Descripteurs de squelette sur des images réelles : cohérence et invariance sous rotation de 90°.}}{17}{table.caption.13}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {7.1}{\ignorespaces Composition des trois vecteurs de caractéristiques.}}{19}{table.caption.14}%
+\contentsline {table}{\numberline {7.2}{\ignorespaces Statistiques des descripteurs bruts du squelette sur les 180 images.}}{19}{table.caption.15}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {10.1}{\ignorespaces mAP et métriques au seuil pour les six configurations (179 requêtes).}}{24}{table.caption.17}%
+\contentsline {table}{\numberline {10.2}{\ignorespaces mAP par classe pour chaque représentation et chaque distance.}}{26}{table.caption.20}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {A.1}{\ignorespaces Synthèse des technologies.}}{32}{table.caption.23}%
+\contentsfinish 
+\contentsfinish 

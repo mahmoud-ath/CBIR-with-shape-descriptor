@@ -1,0 +1,56 @@
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{Résumé}{1}{chapter*.4}%
+\contentsline {chapter}{\numberline {1}Introduction générale}{2}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Contexte}{2}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Problématique}{2}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Objectifs du projet}{2}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Méthodologie}{3}{section.1.4}%
+\contentsline {chapter}{\numberline {2}État de l'art et notions théoriques}{4}{chapter.2}%
+\contentsline {section}{\numberline {2.1}La recherche d'images par le contenu}{4}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Prétraitements des images binaires}{4}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Contour et squelette}{5}{section.2.3}%
+\contentsline {chapter}{\numberline {3}Description du dataset}{6}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Inventaire}{6}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Nature du signal}{7}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Résolutions et cadrage}{7}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Variabilité intra-classe : le fait déterminant}{8}{section.3.4}%
+\contentsline {chapter}{\numberline {4}Prétraitements proposés et justifiés}{10}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Alignement par analyse en composantes principales}{11}{section.4.1}%
+\contentsline {chapter}{\numberline {5}Descripteurs de forme et de contour (vecteur A)}{13}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Formules}{13}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Intérêt et limites de chaque descripteur}{14}{section.5.2}%
+\contentsline {chapter}{\numberline {6}Descripteurs de squelette (vecteur B)}{15}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Du masque au graphe}{15}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Trois traitements indispensables}{15}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}Lissage de contour à échelle relative}{15}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}Regroupement spatial des points de branchement}{15}{subsection.6.2.2}%
+\contentsline {subsection}{\numberline {6.2.3}Élagage géométrique des éperons}{16}{subsection.6.2.3}%
+\contentsline {section}{\numberline {6.3}Les huit descripteurs}{16}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Stabilité mesurée}{17}{section.6.4}%
+\contentsline {chapter}{\numberline {7}Construction des vecteurs de caractéristiques}{18}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Le problème des échelles}{18}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Les trois représentations}{18}{section.7.2}%
+\contentsline {chapter}{\numberline {8}Indexation et recherche par image requête}{20}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Indexation de la base}{20}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Distances comparées}{20}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Requête, exclusion et restitution}{20}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Interface web (facultative)}{21}{section.8.4}%
+\contentsline {chapter}{\numberline {9}Méthodologie d'évaluation}{22}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Vérité terrain}{22}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Protocole leave-one-out}{22}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Métriques de performance}{23}{section.9.3}%
+\contentsline {chapter}{\numberline {10}Résultats expérimentaux et comparaison}{24}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Résultats globaux}{24}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Désagrégation par classe}{26}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Forme contre squelette}{27}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Pourquoi la fusion gagne}{27}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Manhattan contre euclidienne}{28}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Les classes difficiles}{28}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Limites méthodologiques}{28}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Perspectives}{29}{section.10.8}%
+\contentsline {chapter}{\numberline {11}Conclusion générale}{30}{chapter.11}%
+\contentsline {chapter}{\numberline {A}Annexes}{31}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Reproductibilité}{31}{section.A.1}%
+\contentsline {section}{\numberline {A.2}Structure du code}{31}{section.A.2}%
+\contentsline {section}{\numberline {A.3}Technologies utilisées}{32}{section.A.3}%
+\contentsfinish 

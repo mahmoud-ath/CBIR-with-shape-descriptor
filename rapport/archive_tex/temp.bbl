@@ -1,0 +1,679 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{blum1967}{inbook}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=32840b77662168be9a600abf8a3e6484}{%
+           family={Blum},
+           familyi={B\bibinitperiod},
+           given={Harry},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=7d1074e6721cb71a173e3b7e452887ec}{%
+           family={Wathen-Dunn},
+           familyi={W\bibinithyphendelim D\bibinitperiod},
+           given={Weiant},
+           giveni={W\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cambridge, MA}%
+      }
+      \list{publisher}{1}{%
+        {MIT Press}%
+      }
+      \strng{namehash}{32840b77662168be9a600abf8a3e6484}
+      \strng{fullhash}{32840b77662168be9a600abf8a3e6484}
+      \strng{fullhashraw}{32840b77662168be9a600abf8a3e6484}
+      \strng{bibnamehash}{32840b77662168be9a600abf8a3e6484}
+      \strng{authorbibnamehash}{32840b77662168be9a600abf8a3e6484}
+      \strng{authornamehash}{32840b77662168be9a600abf8a3e6484}
+      \strng{authorfullhash}{32840b77662168be9a600abf8a3e6484}
+      \strng{authorfullhashraw}{32840b77662168be9a600abf8a3e6484}
+      \strng{editorbibnamehash}{7d1074e6721cb71a173e3b7e452887ec}
+      \strng{editornamehash}{7d1074e6721cb71a173e3b7e452887ec}
+      \strng{editorfullhash}{7d1074e6721cb71a173e3b7e452887ec}
+      \strng{editorfullhashraw}{7d1074e6721cb71a173e3b7e452887ec}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Models for the Perception of Speech and Visual Form}
+      \field{title}{A Transformation for Extracting New Descriptors of Shape}
+      \field{year}{1967}
+      \field{pages}{362\bibrangedash 380}
+      \range{pages}{19}
+    \endentry
+    \entry{gonzalez2018}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=5f31862745135171ca35d78a6a43afb9}{%
+           family={González},
+           familyi={G\bibinitperiod},
+           given={Rafael\bibnamedelima C.},
+           giveni={R\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f7e4f4ce32d8e1ac04f7ee5eefcabe8f}{%
+           family={Woods},
+           familyi={W\bibinitperiod},
+           given={Richard\bibnamedelima E.},
+           giveni={R\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Pearson}%
+      }
+      \strng{namehash}{1ff4c97abdabc0ef6a4d98b577439610}
+      \strng{fullhash}{1ff4c97abdabc0ef6a4d98b577439610}
+      \strng{fullhashraw}{1ff4c97abdabc0ef6a4d98b577439610}
+      \strng{bibnamehash}{1ff4c97abdabc0ef6a4d98b577439610}
+      \strng{authorbibnamehash}{1ff4c97abdabc0ef6a4d98b577439610}
+      \strng{authornamehash}{1ff4c97abdabc0ef6a4d98b577439610}
+      \strng{authorfullhash}{1ff4c97abdabc0ef6a4d98b577439610}
+      \strng{authorfullhashraw}{1ff4c97abdabc0ef6a4d98b577439610}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{4}
+      \field{isbn}{9780133356724}
+      \field{title}{Digital Image Processing}
+      \field{year}{2018}
+    \endentry
+    \entry{hu1962}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c344b9ae1667f5b01984c25f0849bbca}{%
+           family={Hu},
+           familyi={H\bibinitperiod},
+           given={Ming-Kuei},
+           giveni={M\bibinithyphendelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c344b9ae1667f5b01984c25f0849bbca}
+      \strng{fullhash}{c344b9ae1667f5b01984c25f0849bbca}
+      \strng{fullhashraw}{c344b9ae1667f5b01984c25f0849bbca}
+      \strng{bibnamehash}{c344b9ae1667f5b01984c25f0849bbca}
+      \strng{authorbibnamehash}{c344b9ae1667f5b01984c25f0849bbca}
+      \strng{authornamehash}{c344b9ae1667f5b01984c25f0849bbca}
+      \strng{authorfullhash}{c344b9ae1667f5b01984c25f0849bbca}
+      \strng{authorfullhashraw}{c344b9ae1667f5b01984c25f0849bbca}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IRE Transactions on Information Theory}
+      \field{number}{2}
+      \field{title}{Visual Pattern Recognition by Moment Invariants}
+      \field{volume}{8}
+      \field{year}{1962}
+      \field{pages}{179\bibrangedash 187}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1109/TIT.1962.1057692
+      \endverb
+    \endentry
+    \entry{otsu1979}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4c9490b4888796e772e507d10bb89b3f}{%
+           family={Otsu},
+           familyi={O\bibinitperiod},
+           given={Nobuyuki},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{4c9490b4888796e772e507d10bb89b3f}
+      \strng{fullhash}{4c9490b4888796e772e507d10bb89b3f}
+      \strng{fullhashraw}{4c9490b4888796e772e507d10bb89b3f}
+      \strng{bibnamehash}{4c9490b4888796e772e507d10bb89b3f}
+      \strng{authorbibnamehash}{4c9490b4888796e772e507d10bb89b3f}
+      \strng{authornamehash}{4c9490b4888796e772e507d10bb89b3f}
+      \strng{authorfullhash}{4c9490b4888796e772e507d10bb89b3f}
+      \strng{authorfullhashraw}{4c9490b4888796e772e507d10bb89b3f}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Systems, Man, and Cybernetics}
+      \field{number}{1}
+      \field{title}{A Threshold Selection Method from Gray-Level Histograms}
+      \field{volume}{9}
+      \field{year}{1979}
+      \field{pages}{62\bibrangedash 66}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1109/TSMC.1979.4310076
+      \endverb
+    \endentry
+    \entry{vanderwalt2014}{article}{}{}
+      \name{author}{8}{}{%
+        {{un=0,uniquepart=base,hash=6dc31d04720c266687c6c4728ce93ed7}{%
+           family={Walt},
+           familyi={W\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod},
+           givenun=0,
+           prefix={van\bibnamedelima der},
+           prefixi={v\bibinitperiod\bibinitdelim d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=85c10679ad8f08c2b0ea65e5de627728}{%
+           family={Schönberger},
+           familyi={S\bibinitperiod},
+           given={Johannes\bibnamedelima L.},
+           giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8c435c98f7175eec5cb17c38ccd93512}{%
+           family={Nunez-Iglesias},
+           familyi={N\bibinithyphendelim I\bibinitperiod},
+           given={Juan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ad63bb78450d8f1615026773f0e61b12}{%
+           family={Boulogne},
+           familyi={B\bibinitperiod},
+           given={François},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d13718bc926e5a50cdc7fda8f6286777}{%
+           family={Warner},
+           familyi={W\bibinitperiod},
+           given={Joshua\bibnamedelima D.},
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7ca13a2e05997ae75c39fa7996977f43}{%
+           family={Yager},
+           familyi={Y\bibinitperiod},
+           given={Neil},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c7afdfacfc751650f4ffc8017c917bb1}{%
+           family={Gouillart},
+           familyi={G\bibinitperiod},
+           given={Emmanuelle},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=196b0f9888441e1e638c15e8b8358455}{%
+           family={Yu},
+           familyi={Y\bibinitperiod},
+           given={Tony},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1a9e58ef58efba401a07cc71ddb3f379}
+      \strng{fullhash}{dcc1003e44cc3bb8327b87e841031679}
+      \strng{fullhashraw}{dcc1003e44cc3bb8327b87e841031679}
+      \strng{bibnamehash}{dcc1003e44cc3bb8327b87e841031679}
+      \strng{authorbibnamehash}{dcc1003e44cc3bb8327b87e841031679}
+      \strng{authornamehash}{1a9e58ef58efba401a07cc71ddb3f379}
+      \strng{authorfullhash}{dcc1003e44cc3bb8327b87e841031679}
+      \strng{authorfullhashraw}{dcc1003e44cc3bb8327b87e841031679}
+      \field{sortinit}{v}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{PeerJ}
+      \field{title}{scikit-image: Image Processing in {Python}}
+      \field{volume}{2}
+      \field{year}{2014}
+      \field{pages}{e453}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.7717/peerj.453
+      \endverb
+    \endentry
+    \entry{virtanen2020}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=18703a2bb6a62484483c193a212da2f8}{%
+           family={Virtanen},
+           familyi={V\bibinitperiod},
+           given={Pauli},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=646fbfe08374cc41c2f9bd971d8c4725}{%
+           family={Gommers},
+           familyi={G\bibinitperiod},
+           given={Ralf},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d500f4849030f34359cdb3e1513acf83}{%
+           family={Oliphant},
+           familyi={O\bibinitperiod},
+           given={Travis\bibnamedelima E.},
+           giveni={T\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f252038edd7f112d75da3bf0c1edecbc}
+      \strng{fullhash}{2614ea043823efadef6a201c96446be0}
+      \strng{fullhashraw}{2614ea043823efadef6a201c96446be0}
+      \strng{bibnamehash}{2614ea043823efadef6a201c96446be0}
+      \strng{authorbibnamehash}{2614ea043823efadef6a201c96446be0}
+      \strng{authornamehash}{f252038edd7f112d75da3bf0c1edecbc}
+      \strng{authorfullhash}{2614ea043823efadef6a201c96446be0}
+      \strng{authorfullhashraw}{2614ea043823efadef6a201c96446be0}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Methods}
+      \field{number}{3}
+      \field{title}{{SciPy} 1.0: Fundamental Algorithms for Scientific Computing in {Python}}
+      \field{volume}{17}
+      \field{year}{2020}
+      \field{pages}{261\bibrangedash 272}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1038/s41592-019-0686-2
+      \endverb
+    \endentry
+    \entry{zhangsuen1984}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=5bdd31e5b8d0f275170129dd0b42e1d6}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={T.\bibnamedelimi Y.},
+           giveni={T\bibinitperiod\bibinitdelim Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=66ba394db8e78c8659d0d4cfc14a528d}{%
+           family={Suen},
+           familyi={S\bibinitperiod},
+           given={Ching\bibnamedelima Y.},
+           giveni={C\bibinitperiod\bibinitdelim Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{4a8b8c64d9a58d05a42b95d0a2e96fc5}
+      \strng{fullhash}{4a8b8c64d9a58d05a42b95d0a2e96fc5}
+      \strng{fullhashraw}{4a8b8c64d9a58d05a42b95d0a2e96fc5}
+      \strng{bibnamehash}{4a8b8c64d9a58d05a42b95d0a2e96fc5}
+      \strng{authorbibnamehash}{4a8b8c64d9a58d05a42b95d0a2e96fc5}
+      \strng{authornamehash}{4a8b8c64d9a58d05a42b95d0a2e96fc5}
+      \strng{authorfullhash}{4a8b8c64d9a58d05a42b95d0a2e96fc5}
+      \strng{authorfullhashraw}{4a8b8c64d9a58d05a42b95d0a2e96fc5}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Communications of the ACM}
+      \field{number}{3}
+      \field{title}{A Fast Parallel Algorithm for Thinning Digital Patterns}
+      \field{volume}{27}
+      \field{year}{1984}
+      \field{pages}{236\bibrangedash 239}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1145/357994.358023
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{blum1967}{inbook}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=32840b77662168be9a600abf8a3e6484}{%
+           family={Blum},
+           familyi={B\bibinitperiod},
+           given={Harry},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=7d1074e6721cb71a173e3b7e452887ec}{%
+           family={Wathen-Dunn},
+           familyi={W\bibinithyphendelim D\bibinitperiod},
+           given={Weiant},
+           giveni={W\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cambridge, MA}%
+      }
+      \list{publisher}{1}{%
+        {MIT Press}%
+      }
+      \strng{namehash}{32840b77662168be9a600abf8a3e6484}
+      \strng{fullhash}{32840b77662168be9a600abf8a3e6484}
+      \strng{fullhashraw}{32840b77662168be9a600abf8a3e6484}
+      \strng{bibnamehash}{32840b77662168be9a600abf8a3e6484}
+      \strng{authorbibnamehash}{32840b77662168be9a600abf8a3e6484}
+      \strng{authornamehash}{32840b77662168be9a600abf8a3e6484}
+      \strng{authorfullhash}{32840b77662168be9a600abf8a3e6484}
+      \strng{authorfullhashraw}{32840b77662168be9a600abf8a3e6484}
+      \strng{editorbibnamehash}{7d1074e6721cb71a173e3b7e452887ec}
+      \strng{editornamehash}{7d1074e6721cb71a173e3b7e452887ec}
+      \strng{editorfullhash}{7d1074e6721cb71a173e3b7e452887ec}
+      \strng{editorfullhashraw}{7d1074e6721cb71a173e3b7e452887ec}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Models for the Perception of Speech and Visual Form}
+      \field{title}{A Transformation for Extracting New Descriptors of Shape}
+      \field{year}{1967}
+      \field{pages}{362\bibrangedash 380}
+      \range{pages}{19}
+    \endentry
+    \entry{gonzalez2018}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=5f31862745135171ca35d78a6a43afb9}{%
+           family={González},
+           familyi={G\bibinitperiod},
+           given={Rafael\bibnamedelima C.},
+           giveni={R\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f7e4f4ce32d8e1ac04f7ee5eefcabe8f}{%
+           family={Woods},
+           familyi={W\bibinitperiod},
+           given={Richard\bibnamedelima E.},
+           giveni={R\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Pearson}%
+      }
+      \strng{namehash}{1ff4c97abdabc0ef6a4d98b577439610}
+      \strng{fullhash}{1ff4c97abdabc0ef6a4d98b577439610}
+      \strng{fullhashraw}{1ff4c97abdabc0ef6a4d98b577439610}
+      \strng{bibnamehash}{1ff4c97abdabc0ef6a4d98b577439610}
+      \strng{authorbibnamehash}{1ff4c97abdabc0ef6a4d98b577439610}
+      \strng{authornamehash}{1ff4c97abdabc0ef6a4d98b577439610}
+      \strng{authorfullhash}{1ff4c97abdabc0ef6a4d98b577439610}
+      \strng{authorfullhashraw}{1ff4c97abdabc0ef6a4d98b577439610}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{4}
+      \field{isbn}{9780133356724}
+      \field{title}{Digital Image Processing}
+      \field{year}{2018}
+    \endentry
+    \entry{hu1962}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c344b9ae1667f5b01984c25f0849bbca}{%
+           family={Hu},
+           familyi={H\bibinitperiod},
+           given={Ming-Kuei},
+           giveni={M\bibinithyphendelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c344b9ae1667f5b01984c25f0849bbca}
+      \strng{fullhash}{c344b9ae1667f5b01984c25f0849bbca}
+      \strng{fullhashraw}{c344b9ae1667f5b01984c25f0849bbca}
+      \strng{bibnamehash}{c344b9ae1667f5b01984c25f0849bbca}
+      \strng{authorbibnamehash}{c344b9ae1667f5b01984c25f0849bbca}
+      \strng{authornamehash}{c344b9ae1667f5b01984c25f0849bbca}
+      \strng{authorfullhash}{c344b9ae1667f5b01984c25f0849bbca}
+      \strng{authorfullhashraw}{c344b9ae1667f5b01984c25f0849bbca}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IRE Transactions on Information Theory}
+      \field{number}{2}
+      \field{title}{Visual Pattern Recognition by Moment Invariants}
+      \field{volume}{8}
+      \field{year}{1962}
+      \field{pages}{179\bibrangedash 187}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1109/TIT.1962.1057692
+      \endverb
+    \endentry
+    \entry{otsu1979}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4c9490b4888796e772e507d10bb89b3f}{%
+           family={Otsu},
+           familyi={O\bibinitperiod},
+           given={Nobuyuki},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{4c9490b4888796e772e507d10bb89b3f}
+      \strng{fullhash}{4c9490b4888796e772e507d10bb89b3f}
+      \strng{fullhashraw}{4c9490b4888796e772e507d10bb89b3f}
+      \strng{bibnamehash}{4c9490b4888796e772e507d10bb89b3f}
+      \strng{authorbibnamehash}{4c9490b4888796e772e507d10bb89b3f}
+      \strng{authornamehash}{4c9490b4888796e772e507d10bb89b3f}
+      \strng{authorfullhash}{4c9490b4888796e772e507d10bb89b3f}
+      \strng{authorfullhashraw}{4c9490b4888796e772e507d10bb89b3f}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Systems, Man, and Cybernetics}
+      \field{number}{1}
+      \field{title}{A Threshold Selection Method from Gray-Level Histograms}
+      \field{volume}{9}
+      \field{year}{1979}
+      \field{pages}{62\bibrangedash 66}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1109/TSMC.1979.4310076
+      \endverb
+    \endentry
+    \entry{vanderwalt2014}{article}{}{}
+      \name{author}{8}{}{%
+        {{un=0,uniquepart=base,hash=6dc31d04720c266687c6c4728ce93ed7}{%
+           family={Walt},
+           familyi={W\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod},
+           givenun=0,
+           prefix={van\bibnamedelima der},
+           prefixi={v\bibinitperiod\bibinitdelim d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=85c10679ad8f08c2b0ea65e5de627728}{%
+           family={Schönberger},
+           familyi={S\bibinitperiod},
+           given={Johannes\bibnamedelima L.},
+           giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8c435c98f7175eec5cb17c38ccd93512}{%
+           family={Nunez-Iglesias},
+           familyi={N\bibinithyphendelim I\bibinitperiod},
+           given={Juan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ad63bb78450d8f1615026773f0e61b12}{%
+           family={Boulogne},
+           familyi={B\bibinitperiod},
+           given={François},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d13718bc926e5a50cdc7fda8f6286777}{%
+           family={Warner},
+           familyi={W\bibinitperiod},
+           given={Joshua\bibnamedelima D.},
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7ca13a2e05997ae75c39fa7996977f43}{%
+           family={Yager},
+           familyi={Y\bibinitperiod},
+           given={Neil},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c7afdfacfc751650f4ffc8017c917bb1}{%
+           family={Gouillart},
+           familyi={G\bibinitperiod},
+           given={Emmanuelle},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=196b0f9888441e1e638c15e8b8358455}{%
+           family={Yu},
+           familyi={Y\bibinitperiod},
+           given={Tony},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1a9e58ef58efba401a07cc71ddb3f379}
+      \strng{fullhash}{dcc1003e44cc3bb8327b87e841031679}
+      \strng{fullhashraw}{dcc1003e44cc3bb8327b87e841031679}
+      \strng{bibnamehash}{dcc1003e44cc3bb8327b87e841031679}
+      \strng{authorbibnamehash}{dcc1003e44cc3bb8327b87e841031679}
+      \strng{authornamehash}{1a9e58ef58efba401a07cc71ddb3f379}
+      \strng{authorfullhash}{dcc1003e44cc3bb8327b87e841031679}
+      \strng{authorfullhashraw}{dcc1003e44cc3bb8327b87e841031679}
+      \field{sortinit}{v}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{PeerJ}
+      \field{title}{scikit-image: Image Processing in {Python}}
+      \field{volume}{2}
+      \field{year}{2014}
+      \field{pages}{e453}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.7717/peerj.453
+      \endverb
+    \endentry
+    \entry{virtanen2020}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=18703a2bb6a62484483c193a212da2f8}{%
+           family={Virtanen},
+           familyi={V\bibinitperiod},
+           given={Pauli},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=646fbfe08374cc41c2f9bd971d8c4725}{%
+           family={Gommers},
+           familyi={G\bibinitperiod},
+           given={Ralf},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d500f4849030f34359cdb3e1513acf83}{%
+           family={Oliphant},
+           familyi={O\bibinitperiod},
+           given={Travis\bibnamedelima E.},
+           giveni={T\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f252038edd7f112d75da3bf0c1edecbc}
+      \strng{fullhash}{2614ea043823efadef6a201c96446be0}
+      \strng{fullhashraw}{2614ea043823efadef6a201c96446be0}
+      \strng{bibnamehash}{2614ea043823efadef6a201c96446be0}
+      \strng{authorbibnamehash}{2614ea043823efadef6a201c96446be0}
+      \strng{authornamehash}{f252038edd7f112d75da3bf0c1edecbc}
+      \strng{authorfullhash}{2614ea043823efadef6a201c96446be0}
+      \strng{authorfullhashraw}{2614ea043823efadef6a201c96446be0}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Methods}
+      \field{number}{3}
+      \field{title}{{SciPy} 1.0: Fundamental Algorithms for Scientific Computing in {Python}}
+      \field{volume}{17}
+      \field{year}{2020}
+      \field{pages}{261\bibrangedash 272}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1038/s41592-019-0686-2
+      \endverb
+    \endentry
+    \entry{zhangsuen1984}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=5bdd31e5b8d0f275170129dd0b42e1d6}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={T.\bibnamedelimi Y.},
+           giveni={T\bibinitperiod\bibinitdelim Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=66ba394db8e78c8659d0d4cfc14a528d}{%
+           family={Suen},
+           familyi={S\bibinitperiod},
+           given={Ching\bibnamedelima Y.},
+           giveni={C\bibinitperiod\bibinitdelim Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{4a8b8c64d9a58d05a42b95d0a2e96fc5}
+      \strng{fullhash}{4a8b8c64d9a58d05a42b95d0a2e96fc5}
+      \strng{fullhashraw}{4a8b8c64d9a58d05a42b95d0a2e96fc5}
+      \strng{bibnamehash}{4a8b8c64d9a58d05a42b95d0a2e96fc5}
+      \strng{authorbibnamehash}{4a8b8c64d9a58d05a42b95d0a2e96fc5}
+      \strng{authornamehash}{4a8b8c64d9a58d05a42b95d0a2e96fc5}
+      \strng{authorfullhash}{4a8b8c64d9a58d05a42b95d0a2e96fc5}
+      \strng{authorfullhashraw}{4a8b8c64d9a58d05a42b95d0a2e96fc5}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Communications of the ACM}
+      \field{number}{3}
+      \field{title}{A Fast Parallel Algorithm for Thinning Digital Patterns}
+      \field{volume}{27}
+      \field{year}{1984}
+      \field{pages}{236\bibrangedash 239}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1145/357994.358023
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

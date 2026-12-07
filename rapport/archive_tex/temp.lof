@@ -1,0 +1,23 @@
+\babel@toc {french}{}\relax 
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Un exemple par catégorie. Les formes sont des silhouettes blanches sur fond noir.}}{7}{figure.caption.6}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Résolutions les plus fréquentes : aucune résolution n'est uniforme.}}{8}{figure.caption.7}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Prétraitement sur un exemple par catégorie : original, masque nettoyé, masque normalisé.}}{12}{figure.caption.9}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {8.1}{\ignorespaces Requête \texttt {bat-3} avec le vecteur C et la distance de Manhattan : neuf des dix premiers résultats sont des chauves-souris, la dixième étant une calèche (une seule erreur sur dix).}}{21}{figure.caption.16}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {10.1}{\ignorespaces Comparaison du mAP par représentation et par distance.}}{25}{figure.caption.18}%
+\contentsline {figure}{\numberline {10.2}{\ignorespaces Précision en fonction de $K$ pour les trois vecteurs et les deux distances.}}{25}{figure.caption.19}%
+\contentsline {figure}{\numberline {10.3}{\ignorespaces mAP par classe, distance de Manhattan.}}{26}{figure.caption.21}%
+\contentsline {figure}{\numberline {10.4}{\ignorespaces Distribution de l'AP sur les 179 requêtes : la fusion C réduit la dispersion basse.}}{27}{figure.caption.22}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsfinish 
+\contentsfinish 

@@ -1,0 +1,39 @@
+\babel@toc {french}{}\relax 
+\contentsline {section}{\numberline {1}Introduction et objectifs}{3}{section.1}%
+\contentsline {section}{\numberline {2}Description du dataset}{3}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Inventaire}{3}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Nature du signal}{3}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Résolutions et cadrage}{4}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Variabilité intra-classe : le fait déterminant}{4}{subsection.2.4}%
+\contentsline {section}{\numberline {3}Prétraitements}{5}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Alignement par analyse en composantes principales}{5}{subsection.3.1}%
+\contentsline {section}{\numberline {4}Descripteurs de forme et de contour (vecteur A)}{6}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Formules}{6}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Intérêt et limites de chaque descripteur}{7}{subsection.4.2}%
+\contentsline {section}{\numberline {5}Descripteurs de squelette (vecteur B)}{7}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Du masque au graphe}{7}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Trois traitements indispensables}{7}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Les huit descripteurs}{8}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Stabilité mesurée}{8}{subsection.5.4}%
+\contentsline {section}{\numberline {6}Construction des vecteurs de caractéristiques}{8}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Le problème des échelles}{8}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Les trois représentations}{9}{subsection.6.2}%
+\contentsline {section}{\numberline {7}Indexation et distances}{9}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Distances comparées}{10}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Requête et exclusion}{10}{subsection.7.2}%
+\contentsline {section}{\numberline {8}Méthodologie d'évaluation}{10}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Vérité terrain}{10}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Protocole leave-one-out}{10}{subsection.8.2}%
+\contentsline {subsection}{\numberline {8.3}Métriques}{10}{subsection.8.3}%
+\contentsline {section}{\numberline {9}Résultats expérimentaux}{11}{section.9}%
+\contentsline {subsection}{\numberline {9.1}Résultats globaux}{11}{subsection.9.1}%
+\contentsline {subsection}{\numberline {9.2}Désagrégation par classe}{11}{subsection.9.2}%
+\contentsline {section}{\numberline {10}Comparaison et discussion}{11}{section.10}%
+\contentsline {subsection}{\numberline {10.1}Forme contre squelette}{11}{subsection.10.1}%
+\contentsline {subsection}{\numberline {10.2}Pourquoi la fusion gagne}{12}{subsection.10.2}%
+\contentsline {subsection}{\numberline {10.3}Manhattan contre euclidienne}{12}{subsection.10.3}%
+\contentsline {subsection}{\numberline {10.4}Les classes difficiles}{12}{subsection.10.4}%
+\contentsline {subsection}{\numberline {10.5}Limites méthodologiques}{12}{subsection.10.5}%
+\contentsline {subsection}{\numberline {10.6}Perspectives}{13}{subsection.10.6}%
+\contentsline {section}{\numberline {11}Conclusion}{13}{section.11}%
+\contentsline {section}{\numberline {A}Reproductibilité}{13}{appendix.A}%

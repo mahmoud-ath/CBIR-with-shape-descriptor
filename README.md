@@ -66,7 +66,8 @@ devoir-indiv/
 │   ├── rapport-typst.pdf       # PDF compilé (Typst)
 │   ├── rapport.tex             # rapport LaTeX
 │   └── rapport-latex.pdf       # PDF compilé (LaTeX)
-├── main.py
+├── main.py                     # pipeline CLI complet
+├── webapp.py                   # interface web (stdlib, sans dépendance)
 ├── requirements.txt
 └── README.md
 ```
@@ -114,3 +115,29 @@ tectonic rapport.tex && mv rapport.pdf rapport-latex.pdf
 
 Les deux PDF déjà compilés sont livrés : `rapport/rapport-typst.pdf` et
 `rapport/rapport-latex.pdf`.
+
+---
+
+## 7. Interface web
+
+Une interface web **simple et sans dépendance** (bibliothèque standard
+`http.server` — aucun Flask/Streamlit à installer) est fournie.
+
+```bash
+.venv/bin/python webapp.py                  # http://127.0.0.1:8000
+.venv/bin/python webapp.py --port 8080      # autre port
+.venv/bin/python webapp.py --host 0.0.0.0   # accessible depuis le réseau
+```
+
+Ouvrir ensuite <http://127.0.0.1:8000>. L'interface permet de :
+
+- choisir le **vecteur** (A forme / B squelette / C fusion), la **distance**
+  (Manhattan / Euclidienne / Cosinus) et le nombre de résultats `k` ;
+- partir d'une **image du dataset** ou **téléverser** une image requête ;
+- visualiser les vignettes classées (vert = même catégorie, rouge = autre),
+  la distance, la catégorie et le **mAP attendu** (leave-one-out) ;
+- relancer immédiatement une autre combinaison vecteur/distance.
+
+L'interface réutilise exactement le même index et les mêmes fonctions que le
+reste du projet (`ShapeIndex`, `vectorize_image`, `search`) : les résultats sont
+identiques à ceux de la ligne de commande.
